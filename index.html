@@ -11,7 +11,7 @@
 <style>
 :root{color-scheme:light dark;
  --bg:light-dark(#f3f5f8,#0b1220);--card:light-dark(#fff,#131c2e);--ink:light-dark(#0f172a,#e5edf7);--mut:light-dark(#5b6b80,#8fa1b9);--line:light-dark(#e2e8f0,#24324a);
- --br:#0f766e;--br2:#14b8a6;--deep:#06302c;--acc:#f59e0b;--loc:#2563eb;--done:#16a34a}
+ --br:#0369a1;--br2:#0ea5e9;--deep:#0b0d12;--acc:#f59e0b;--loc:#2563eb;--done:#16a34a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -21,7 +21,7 @@ a{color:inherit}
 svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* nav */
-nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(12px);color:#e6fffb}
+nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--deep) 88%,transparent);backdrop-filter:blur(12px);color:#e0f2fe}
 nav .w{display:flex;align-items:center;gap:14px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none}
 .logo b{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--br),var(--br2));display:grid;place-items:center;box-shadow:0 6px 18px #0006}
@@ -32,17 +32,17 @@ nav .links a:hover{opacity:1}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .btn.p{background:var(--acc);color:#291800;box-shadow:0 10px 30px #f59e0b55}
 .btn.p:hover{transform:translateY(-2px)}
-.btn.g{background:#ffffff14;color:#e6fffb;border:1px solid #ffffff33}
+.btn.g{background:#ffffff14;color:#e0f2fe;border:1px solid #ffffff33}
 .btn.off{background:#ffffff0d;color:#9fb5b1;border:1px dashed #ffffff33;cursor:not-allowed}
 nav .btn{min-height:40px;padding:0 16px;font-size:14px}
 
 /* hero */
-.hero{background:radial-gradient(1200px 600px at 20% 10%,#0f766e 0,transparent 60%),linear-gradient(160deg,#06302c,#041b19 70%);color:#e6fffb;overflow:hidden;position:relative}
+.hero{background:radial-gradient(1200px 600px at 20% 10%,#0369a1 0,transparent 60%),linear-gradient(160deg,#0b0d12,#060708 70%);color:#e0f2fe;overflow:hidden;position:relative}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center;min-height:min(86vh,760px);padding-block:48px}
 .hero h1{font-size:clamp(34px,5vw,54px);line-height:1.12;margin:0 0 18px}
-.hero p{font-size:18px;color:#b6d8d3;max-width:34em;margin:0 0 28px}
+.hero p{font-size:18px;color:#b8c4d0;max-width:34em;margin:0 0 28px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.ver{margin-top:16px;font-size:14px;color:#8fbab4}
+.ver{margin-top:16px;font-size:14px;color:#8e9aa8}
 .ver code{background:#ffffff14;padding:2px 8px;border-radius:8px}
 
 /* 3D phone */
@@ -71,23 +71,23 @@ h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;margin:0 0 12px}
 .card:hover{transform:translateY(-6px) rotateX(4deg);box-shadow:0 24px 50px #0f172a22}
 .card h3{margin:14px 0 6px;font-size:19px}
 .card p{margin:0;color:var(--mut);font-size:15px}
-.b3{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff;box-shadow:0 10px 22px var(--c,#0f766e)55,inset 0 2px 0 #ffffff55,inset 0 -4px 0 #0002;background:linear-gradient(145deg,color-mix(in srgb,var(--c) 70%,#fff),var(--c))}
+.b3{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:#fff;box-shadow:0 10px 22px var(--c,#0369a1)55,inset 0 2px 0 #ffffff55,inset 0 -4px 0 #0002;background:linear-gradient(145deg,color-mix(in srgb,var(--c) 70%,#fff),var(--c))}
 .b3 svg.i{width:26px;height:26px}
 
-.steps{background:var(--deep);color:#e6fffb}
-.steps .lead{color:#9fc7c1}
+.steps{background:var(--deep);color:#e0f2fe}
+.steps .lead{color:#9fb0c0}
 .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
 .st{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:20px;padding:22px;position:relative}
 .st .n{width:40px;height:40px;border-radius:50%;background:var(--acc);color:#291800;font-weight:700;display:grid;place-items:center;margin-bottom:12px}
 .st h3{margin:0 0 6px;font-size:18px}
-.st p{margin:0;color:#a9cfc9;font-size:15px}
+.st p{margin:0;color:#a9b8c6;font-size:15px}
 
-.dl{background:linear-gradient(135deg,var(--br),#0b4f49);color:#fff;border-radius:30px;padding:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center}
+.dl{background:linear-gradient(135deg,var(--br),#0c4a6e);color:#fff;border-radius:30px;padding:44px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center}
 .dl h2{color:#fff}
-.dl p{color:#c9ece7;margin:0 0 6px}
+.dl p{color:#cfe4f2;margin:0 0 6px}
 .dl .cta{display:flex;flex-direction:column;gap:12px;min-width:250px}
-.qr{background:#fff;border-radius:18px;padding:12px;display:grid;justify-items:center;gap:6px;color:#06302c;font-size:13px;text-align:center}.qr div{width:150px;height:150px}.qr img,.qr canvas{width:150px!important;height:150px!important}
-.dl small{color:#a6d8d1;font-size:13px}
+.qr{background:#fff;border-radius:18px;padding:12px;display:grid;justify-items:center;gap:6px;color:#0b0d12;font-size:13px;text-align:center}.qr div{width:150px;height:150px}.qr img,.qr canvas{width:150px!important;height:150px!important}
+.dl small{color:#a6cde6;font-size:13px}
 .note{font-size:14px;color:var(--mut);margin-top:18px}
 footer{padding:30px 0 40px;color:var(--mut);font-size:14px;text-align:center}
 
@@ -159,10 +159,10 @@ footer{padding:30px 0 40px;color:var(--mut);font-size:14px;text-align:center}
       <path d="M-10 230 L270 240"/><path d="M130 -10 L135 560"/><path d="M-10 440 L270 420"/>
      </g>
      <path d="M-10 120 L270 160M-10 330 L270 300" stroke="#fb923c" stroke-width="4" fill="none" opacity=".8"/>
-     <g fill="#14b8a6" opacity=".18"><rect x="20" y="20" width="30" height="80" rx="4"/><rect x="100" y="180" width="22" height="40" rx="4"/><rect x="200" y="360" width="40" height="40" rx="4"/><rect x="20" y="360" width="30" height="60" rx="4"/></g>
-     <path class="route" d="M128 470 L135 400 L90 330 L75 240 L170 180 L190 100" stroke="#2dd4bf" stroke-width="5" fill="none" stroke-linecap="round"/>
-     <circle class="pulse" cx="128" cy="470" r="10" fill="#2dd4bf"/>
-     <circle cx="128" cy="470" r="8" fill="#fff" stroke="#14b8a6" stroke-width="4"/>
+     <g fill="#0ea5e9" opacity=".18"><rect x="20" y="20" width="30" height="80" rx="4"/><rect x="100" y="180" width="22" height="40" rx="4"/><rect x="200" y="360" width="40" height="40" rx="4"/><rect x="20" y="360" width="30" height="60" rx="4"/></g>
+     <path class="route" d="M128 470 L135 400 L90 330 L75 240 L170 180 L190 100" stroke="#38bdf8" stroke-width="5" fill="none" stroke-linecap="round"/>
+     <circle class="pulse" cx="128" cy="470" r="10" fill="#38bdf8"/>
+     <circle cx="128" cy="470" r="8" fill="#fff" stroke="#0ea5e9" stroke-width="4"/>
      <g class="pin" style="animation-delay:.2s"><path d="M90 330c0 0-14-12-14-22a14 14 0 0 1 28 0c0 10-14 22-14 22z" fill="#2563eb"/><text x="90" y="313" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">1</text></g>
      <g class="pin" style="animation-delay:.45s"><path d="M75 240c0 0-14-12-14-22a14 14 0 0 1 28 0c0 10-14 22-14 22z" fill="#2563eb"/><text x="75" y="223" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">2</text></g>
      <g class="pin" style="animation-delay:.7s"><path d="M170 180c0 0-14-12-14-22a14 14 0 0 1 28 0c0 10-14 22-14 22z" fill="#2563eb"/><text x="170" y="163" fill="#fff" font-size="12" font-weight="700" text-anchor="middle">3</text></g>
@@ -219,17 +219,17 @@ footer{padding:30px 0 40px;color:var(--mut);font-size:14px;text-align:center}
 
  document.querySelectorAll("[data-apk]").forEach(a => { a.href = LATEST.url; });
  document.getElementById("verLine").innerHTML = `آخر نسخة: <code>${LATEST.version}</code> · أندرويد`;
- try { new QRCode(document.getElementById("qr"), { text: LATEST.url, width: 300, height: 300, colorDark: "#06302c", colorLight: "#ffffff" }); } catch (e) { document.querySelector(".qr").remove(); }
+ try { new QRCode(document.getElementById("qr"), { text: LATEST.url, width: 300, height: 300, colorDark: "#0b0d12", colorLight: "#ffffff" }); } catch (e) { document.querySelector(".qr").remove(); }
  document.getElementById("verSmall").textContent = "النسخة الحالية " + LATEST.version;
 
  const F = [
-  ["camera", "#0f766e", "يقرا الملصق", "تصوّر الملصق ويطلّع الاسم، الرقم، المتجر، المنطقة، المبلغ والغرض. تراجعها وتعدّل قبل ما تحفظ."],
+  ["camera", "#0369a1", "يقرا الملصق", "تصوّر الملصق ويطلّع الاسم، الرقم، المتجر، المنطقة، المبلغ والغرض. تراجعها وتعدّل قبل ما تحفظ."],
   ["chat", "#16a34a", "رسالة واتساب جاهزة", "كلايش تختارها أنت، تنملي باسم الزبون وطلبه وسعره. أنت بس تدوس إرسال."],
   ["map", "#2563eb", "خريطة ثلاثية الأبعاد", "كل الطلبات على خريطة وحدة نهاري وليلي، وصورة الملصق تطلع من تدوس على الزبون."],
   ["nav", "#7c3aed", "أقصر طريق وملاحة", "يرتّب الزبائن اللي أرسلوا لوكيشن بأقصر طريق، ويوجّهك بالصوت أو بكوكل ماب أو ويز."],
   ["pin", "#e11d48", "اللوكيشن من واتساب", "الزبون يرسل موقعه، تفتحه بـ\"فتح باستخدام\" طلباتي، وتختار الزبون. يصير جاهز على الخريطة."],
   ["cash", "#f59e0b", "حساب اليوم", "النقد، أجورك حسب كل شركة، الإكراميات، المصاريف والكيلومترات. تقرير يومي وأسبوعي وشهري."],
-  ["clock", "#0891b2", "تأجيل وتذكير", "طلب تأجّل؟ دوس بعد ساعة، ساعتين، أو وقت معيّن، وينزل لآخر القائمة لحد وقته."],
+  ["clock", "#0284c7", "تأجيل وتذكير", "طلب تأجّل؟ دوس بعد ساعة، ساعتين، أو وقت معيّن، وينزل لآخر القائمة لحد وقته."],
   ["moon", "#475569", "وضع التركيز", "من تمشي للزبون يخفي كل شي ويخلّي الخريطة والطريق بس. بلا إشعارات تشتّتك."],
   ["lock", "#0f172a", "بياناتك عندك", "كل الطلبات محفوظة على موبايلك بس، مع نسخة احتياطية تحفظها أنت."]
  ];
